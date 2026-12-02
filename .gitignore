@@ -1,0 +1,25 @@
+# ══ Datos derivados del juego — NUNCA subir (copyright de HO! Games) ══
+data/**
+!data/README.md
+extracted/
+work/
+out/
+*.png
+
+# ══ Binarios de terceros (descargar de repos oficiales, ver README) ══
+tools/_libs/
+*.zip
+
+# ══ Herramientas descargadas ══
+uabea/
+assetripper/
+dotnet-sdk/
+venv/
+
+# ══ Builds ══
+bin/
+obj/
+
+# ══ OS ══
+Thumbs.db
+.DS_Store
